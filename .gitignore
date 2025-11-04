@@ -1,0 +1,29 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Build artifacts
+.vscode/.browse.c_cpp.db
+**/*.elf
+**/*.hex
+**/*.bin
+**/*.map
+
+# VS Code specific files
+.vscode/extensions.json
+.vscode/settings.json
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+
+# Other common ignored files
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*~
+*.tmp
